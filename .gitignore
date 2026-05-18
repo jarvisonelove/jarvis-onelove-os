@@ -1,0 +1,11 @@
+node_modules
+.next
+out
+.env.local
+.env.*.local
+*.log
+.DS_Store
+
+# Auto-generated briefings — keep folder, drop contents
+/data/briefings/*
+!/data/briefings/.gitkeep
